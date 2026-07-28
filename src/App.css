@@ -26,3 +26,63 @@
   color: var(--muted);
   font-size: 0.95rem;
 }
+
+.back-btn {
+  align-self: flex-start;
+  margin: 0 auto 16px 0;
+  width: fit-content;
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.back-btn:hover {
+  background: var(--surface-hover);
+}
+
+.menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 900px;
+}
+
+.menu-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 28px 20px;
+  cursor: pointer;
+  color: var(--text);
+  transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+  text-align: center;
+}
+
+.menu-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent);
+  background: var(--surface-hover);
+}
+
+.menu-icon {
+  font-size: 2.4rem;
+}
+
+.menu-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.menu-desc {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
